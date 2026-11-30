@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trang chủ - Bài tập 26</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f1f5f9;color:#1e293b}
+header{background:#243b70;color:white;text-align:center;padding:34px 16px}
+main{max-width:850px;margin:28px auto;padding:22px}
+.profile,.links,.guide{background:white;border-radius:14px;padding:22px;margin-bottom:18px;box-shadow:0 5px 18px #0000000c}
+.profile{text-align:center}.avatar{width:130px;height:130px;border-radius:50%;object-fit:cover;background:#e2e8f0;border:4px solid #dbeafe}
+nav{display:flex;flex-wrap:wrap;gap:12px}nav a{background:#3157a4;color:white;text-decoration:none;padding:12px 16px;border-radius:8px}
+nav a:hover{background:#1e3a8a}
+.note{color:#64748b;font-size:14px}
+</style></head><body>
+<header><h1>TRANG CHỦ CÁ NHÂN</h1><p>Bài tập thiết kế và lập trình Web</p></header>
+<main>
+<section class="profile">
+<img class="avatar" src="avatar.jpg" alt="Ảnh đại diện của sinh viên" onerror="this.style.display='none'">
+<h2>Trần Gia Đạt</h2>
+<p>Mã số sinh viên: <strong>241A010634</strong></p>
+</section>
+<section class="links"><h2>Danh mục bài tập</h2><nav>
+<a href="bt23.html">Bài tập 23</a>
+<a href="241A010634bt23.html">Bài tập 23a</a>
+<a href="#guide">Hướng dẫn, mô tả trò chơi</a>
+</nav></section>
+<section class="guide" id="guide"><h2>Hướng dẫn và mô tả trò chơi</h2>
+<p>Đây là trò chơi kiểm tra tốc độ phản xạ chuột. Người chơi bắt đầu với Level 1, click vào mục tiêu để tích lũy điểm. Khi đạt ngưỡng điểm yêu cầu, trò chơi tự chuyển sang Level tiếp theo với mục tiêu nhỏ hơn và xuất hiện nhanh hơn.</p>
+<p>Người chơi có thể chọn thời gian, đổi màu nền và nhập mã số sinh viên. Khi thời gian kết thúc, hệ thống khóa thao tác, hiển thị tổng điểm và lưu 5 thành tích cao nhất trên trình duyệt bằng LocalStorage.</p>
+</section>
+</main></body></html>
